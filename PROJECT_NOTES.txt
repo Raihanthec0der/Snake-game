@@ -1,0 +1,4 @@
+Snake Quest - Realistic Edition
+Portfolio-ready Pygame project.
+Recommended Python: 3.13
+Run: py -3.13 snake.py
